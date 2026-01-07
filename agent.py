@@ -20,7 +20,7 @@ class RefereeAgent:
 
         if not valid:
             self.state.round += 1
-            return f"❌ {result}. Round wasted."
+            return f"{result}. Round wasted."
 
         outcome = resolve_round(result, self.state)
 
@@ -33,8 +33,8 @@ class RefereeAgent:
 
     def final_result(self):
         if self.state.user_score > self.state.bot_score:
-            return "🏆 You win the game!"
+            return "You win the game!"
         elif self.state.bot_score > self.state.user_score:
-            return "🤖 Bot wins the game!"
+            return "Bot wins the game!"
         else:
-            return "🤝 Game is a draw!"
+            return "Game is a draw!"
